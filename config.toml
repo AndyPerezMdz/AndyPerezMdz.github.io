@@ -1,5 +1,5 @@
 # Cambia baseURL por: https://TU_USUARIO.github.io/
-baseURL = "https://andyperezmdz.github.io/"
+baseURL = "https://andyperezmdz.github.io/"  # usuario GitHub: AndyPerezMdz
 languageCode = "es"
 defaultContentLanguage = "es"
 
