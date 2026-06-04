@@ -1,0 +1,34 @@
+# Cambia baseURL por: https://TU_USUARIO.github.io/
+baseURL = "https://andyperezmdz.github.io/"
+languageCode = "es"
+defaultContentLanguage = "es"
+
+theme = "lynx"
+title = "Andrés Pérez Menéndez"
+
+enableEmoji = true
+disableKinds = ["taxonomy", "term"]
+
+[params.author]
+  name = "Andrés Pérez Menéndez"
+  headline = "Desarrollador de software"
+  # Sustituye author.jpg en static/ por tu foto (recomendado: cuadrada, mín. 288×288 px)
+  # image = "author.jpg"
+
+  links = [
+    { email = "mailto:aperezmdz21@gmail.com" },
+    { github = "https://github.com/AndyPerezMdz" },
+    { linkedin = "https://www.linkedin.com/in/itsmenadyp/" },
+    { dev = "https://dev.to/andrs_prezmenndez_521" },
+  ]
+
+[markup.highlight]
+  noClasses = false
+
+[markup.goldmark.renderer]
+  unsafe = true
+
+[module]
+  [module.hugoVersion]
+    extended = false
+    min = "0.86.1"

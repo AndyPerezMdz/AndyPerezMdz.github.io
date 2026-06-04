@@ -1,0 +1,14 @@
+# Hugo
+/public/
+.hugo_build.lock
+/resources/_gen/
+/assets/jsconfig.json
+hugo_stats.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
